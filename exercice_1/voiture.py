@@ -9,7 +9,7 @@ class Voiture:
             self.kilometrage=kilometrage
             self.prix_neuf=prix_neuf
             Voiture.nb_voitures +=1
-            pass
+            
 
       def afficher(self):
             print(f"votre vehicule est de: marque:{self.marque}|modele:{self.modele}|annee:{self.kilometrage}|prix_neuf:{self.prix_neuf}")
